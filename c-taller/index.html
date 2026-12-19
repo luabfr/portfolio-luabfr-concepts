@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es" data-concept="c">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Concepto C · El taller abierto (prototipo)</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ece4d2">
+  <script>
+    document.documentElement.classList.add('js-loading');
+    setTimeout(function () { document.documentElement.classList.remove('js-loading'); }, 3500);
+  </script>
+  <link rel="stylesheet" href="../node_modules/@fontsource-variable/bricolage-grotesque/wdth.css">
+  <link rel="stylesheet" href="../node_modules/@fontsource-variable/jetbrains-mono/wght.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="bar">
+    <a class="bar-back" href="../index.html">← Conceptos</a>
+    <nav class="tabs" aria-label="Escenas">
+      <button type="button" class="tab" data-go="0" aria-current="page" style="--tr:-1.6deg">Inicio</button>
+      <button type="button" class="tab" data-go="1" style="--tr:1.2deg">Contratame</button>
+      <button type="button" class="tab" data-go="2" style="--tr:-.8deg">Jugá</button>
+      <button type="button" class="tab" data-go="3" style="--tr:1.5deg">Aprendé</button>
+    </nav>
+    <button type="button" class="tool" data-motion-toggle aria-pressed="false"><span class="long">Movimiento</span><span class="short">Mov.</span> <b>completo</b></button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="scene hero is-lit" id="inicio" aria-labelledby="name">
+      <p class="eyebrow">Taller abierto · diseño, código y hardware</p>
+      <h1 class="name" id="name" aria-label="Luciano Fritschy">
+        <span class="n-line" aria-hidden="true">Luciano</span>
+        <span class="n-line n-marked" aria-hidden="true">
+          <svg class="marker" viewBox="0 0 1000 120" preserveAspectRatio="none"><path d="M 12 72 C 260 40, 540 98, 988 54"/></svg>
+          Fritschy
+        </span>
+      </h1>
+
+      <svg class="trace" viewBox="0 0 1200 140" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle class="pad" cx="30" cy="70" r="9"/>
+        <path class="trace-path" d="M 39 70 H 190 L 206 40 L 238 100 L 270 40 L 302 100 L 334 40 L 350 70 H 700 V 110 H 900 V 70 H 1052"/>
+        <path class="led-body" d="M 1052 44 V 96 L 1096 70 Z"/>
+        <path class="led-line" d="M 1100 44 V 96 M 1100 70 H 1161"/>
+        <g class="rays"><path d="M 1074 32 L 1090 12"/><path d="M 1096 38 L 1112 18"/></g>
+        <circle class="pad" cx="1170" cy="70" r="9"/>
+      </svg>
+
+      <div class="hero-foot">
+        <p class="tagline">Diseño y construyo interfaces que responden: en pantalla, en código y en hardware.</p>
+        <ul class="stickers" aria-label="Perfiles">
+          <li style="--sr:-3deg">Frontend</li><li style="--sr:2deg">UX/UI</li><li style="--sr:-1deg">Design systems</li><li style="--sr:3deg">Arduino · IoT</li><li style="--sr:-2deg">Docencia</li>
+        </ul>
+      </div>
+      <p class="hint">El LED se enciende cuando el circuito se completa. Elegí un cajón en las cintas amarillas.</p>
+    </section>
+  </main>
+
+  <div class="sheet" aria-hidden="true"><p class="sheet-label"></p></div>
+
+  <script src="../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../node_modules/gsap/dist/SplitText.min.js"></script>
+  <script src="../node_modules/gsap/dist/Flip.min.js"></script>
+  <script src="../node_modules/gsap/dist/Draggable.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

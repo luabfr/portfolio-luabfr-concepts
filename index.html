@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tres conceptos para el portfolio (prototipos)</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: light; --bg: #f3f2ee; --ink: #16150f; --dim: #5d5a50; --line: #d9d6cb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    main { max-width: 1120px; margin: 0 auto; padding: clamp(1.5rem, 5vw, 4rem) clamp(1rem, 4vw, 2rem) 5rem; }
+    h1 { margin: 0 0 .6rem; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.02em; }
+    h2 { margin: 3.2rem 0 1rem; font-size: 1.35rem; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid #2447d6; outline-offset: 3px; }
+    .lead { max-width: 62ch; color: var(--dim); margin: 0 0 1rem; }
+    .note { max-width: 62ch; margin: 0; padding: .9rem 1.1rem; border-left: 4px solid var(--ink); background: #fff; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 1.2rem; margin-top: 2rem; }
+    .card { display: flex; flex-direction: column; gap: .8rem; padding: 1.4rem; border: 1px solid var(--line); border-top: 8px solid var(--accent); border-radius: 12px; background: #fff; }
+    .card h2 { margin: 0; font-size: 1.5rem; line-height: 1.15; }
+    .tag { margin: 0; font: 600 .75rem/1 ui-monospace, 'Cascadia Mono', Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+    .card p { margin: 0; }
+    .card h3 { margin: .4rem 0 0; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+    .card ul { margin: 0; padding-left: 1.1rem; }
+    .card li { margin: .2rem 0; }
+    .open { margin-top: auto; display: inline-block; align-self: flex-start; padding: .75rem 1.2rem; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; }
+    .open:hover { background: #333; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); font-size: .98rem; }
+    th, td { padding: .7rem .9rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); background: #fafaf7; }
+    td:first-child { font-weight: 600; width: 28%; }
+    ol, ul.plain { max-width: 70ch; padding-left: 1.2rem; }
+    li { margin: .35rem 0; }
+    code { font: .9em ui-monospace, 'Cascadia Mono', Consolas, monospace; background: #e9e7de; padding: .1em .35em; border-radius: 4px; }
+    .scroll { overflow-x: auto; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="tag">Prototipos descartables · no es el sitio final</p>
+  <h1>Tres conceptos para el portfolio</h1>
+  <p class="lead">Cada prototipo prueba <em>una idea</em> con el mismo contenido de muestra: una portada con letras que se animan, un cambio de sección animado y una tarjeta que se expande. Abrilos en la computadora y en el celular, y decidí con los ojos cuál se parece más a vos.</p>
+  <p class="note">Los textos son provisorios y salen de tus CV del 8/11/2026 y de tus repositorios públicos. No hay nombres de clientes. El contenido definitivo se redacta después de elegir el concepto.</p>
+
+  <div class="cards">
+    <article class="card" style="--accent:#ffb020">
+      <p class="tag">Concepto A</p>
+      <h2>El sitio es un instrumento</h2>
+      <p>Oscuro, con aire de controlador MIDI. Navegás con pads (o con las teclas 1 a 4) y las escenas cambian con una cortina de celdas.</p>
+      <h3>Qué mirar</h3>
+      <ul>
+        <li>Tu nombre como «fader»: las letras se ensanchan donde pasás el cursor.</li>
+        <li>La cortina de celdas que nace desde el pad que tocaste.</li>
+        <li>Las pistas que se abren en el lugar; la de Pigmento tiene un boceto que podés tocar.</li>
+        <li>Sonido opcional (apagado por defecto).</li>
+      </ul>
+      <h3>Riesgo</h3>
+      <p>Que el juego distraiga a quien solo quiere ver tu perfil. Por eso el carril rápido (roles, estado y teclas) está siempre a la vista.</p>
+      <a class="open" href="a-instrumento/">Abrir concepto A</a>
+    </article>
+
+    <article class="card" style="--accent:#6f62ff">
+      <p class="tag">Concepto B</p>
+      <h2>Del token al gesto</h2>
+      <p>Una sola página con scroll narrativo, en serif con carácter. Un token de diseño se convierte en botón, en pantalla y en un servo que se mueve.</p>
+      <h3>Qué mirar</h3>
+      <ul>
+        <li>El título cambia de «rigor» a «juego» (eje SOFT de la tipografía) mientras bajás.</li>
+        <li>La historia fijada en cuatro pasos, y el servo que sigue al deslizador.</li>
+        <li>Las secciones que se cubren entre sí, con esquinas redondeadas.</li>
+        <li>Las tarjetas de color que crecen a pantalla completa.</li>
+      </ul>
+      <h3>Riesgo</h3>
+      <p>Es la narrativa más difícil de coreografiar y de hacer accesible. Con movimiento reducido se muestra como una lista.</p>
+      <a class="open" href="b-token-al-gesto/">Abrir concepto B</a>
+    </article>
+
+    <article class="card" style="--accent:#ffe45e">
+      <p class="tag">Concepto C</p>
+      <h2>El taller abierto</h2>
+      <p>Papel cuadriculado, cintas y fichas. Un circuito que se dibuja enciende un LED; una hoja de papel cruza la pantalla entre secciones.</p>
+      <h3>Qué mirar</h3>
+      <ul>
+        <li>Las letras que se «estampan» y el marcador amarillo que se dibuja.</li>
+        <li>El circuito que se completa y enciende el LED.</li>
+        <li>Fichas que se arrastran de la cinta (en pantallas grandes) y se expanden, y el resto se reacomoda.</li>
+        <li>Los dibujos que se trazan al abrir una ficha.</li>
+      </ul>
+      <h3>Riesgo</h3>
+      <p>Puede leerse como «artesanal» antes que «interactivo». Es el más cálido y el menos parecido a otros portfolios técnicos.</p>
+      <a class="open" href="c-taller/">Abrir concepto C</a>
+    </article>
+  </div>
+
+  <h2>Lo que comparten los tres</h2>
+  <ul class="plain">
+    <li>El nombre es un <code>h1</code> real y el contenido es texto, no imágenes.</li>
+    <li>Botón <strong>Movimiento</strong> arriba: pasa de «completo» a «reducido» al instante, sin recargar. Con el movimiento reducido, A cambia de escena sin cortina, B pierde el fijado y se lee como lista, y C cambia sin hoja ni arrastre. También respeta la preferencia del sistema.</li>
+    <li>Enlace «Saltar al contenido», foco visible y navegación por teclado.</li>
+    <li>Sin cursor propio. Cámara: no hay. Sonido: solo en A, apagado por defecto.</li>
+    <li>Mismo contenido de muestra y misma arquitectura: <em>Contratame</em>, <em>Jugá</em>, <em>Aprendé</em> (en B, una sola página).</li>
+  </ul>
+
+  <h2>Cómo evaluar</h2>
+  <ol>
+    <li>En cinco segundos, ¿se entiende quién sos y qué hacés?</li>
+    <li>¿Te reconocés? ¿Te parece «tuyo» o podría ser de cualquiera?</li>
+    <li>¿Algún movimiento te molesta o te distrae? ¿Falta alguno que esperabas?</li>
+    <li>En el celular, ¿se sigue sintiendo especial o se vuelve una versión recortada?</li>
+    <li>¿Qué sacarías? ¿Qué le robarías a otro concepto? (Se pueden combinar.)</li>
+  </ol>
+
+  <h2>Lo que estos prototipos no son</h2>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Tema</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td>Modo con cámara y manos</td><td>No está incluido. Sería un extra opcional, con permiso explícito, reutilizando lo de Pigmento.</td></tr>
+        <tr><td>3D / WebGL</td><td>No se usa en ninguno. Se evalúa después, solo en una pieza puntual y con alternativa estática.</td></tr>
+        <tr><td>Scroll suave (Lenis)</td><td>No incluido. Se decide en la fase siguiente.</td></tr>
+        <tr><td>Contenido definitivo</td><td>Provisorio. Falta redactar, elegir qué casos mostrar y revisar permisos.</td></tr>
+        <tr><td>Rendimiento y accesibilidad</td><td>Medidas solo a ojo y con revisiones puntuales. Falta una auditoría real en un Android de gama media.</td></tr>
+        <tr><td>Idioma</td><td>Solo español. El sitio final sería ES/EN.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="lead" style="margin-top:2rem">El análisis completo, las referencias y las decisiones pendientes están en <code>direction/01-diagnostico-y-direccion.md</code>.</p>
+</main>
+</body>
+</html>

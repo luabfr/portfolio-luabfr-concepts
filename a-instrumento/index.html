@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es" data-concept="a">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Concepto A · El sitio es un instrumento (prototipo)</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0e0d0c">
+  <script>
+    // Oculta el texto de la portada hasta que las fuentes estén listas; si algo falla, se muestra igual a los 3,5 s.
+    document.documentElement.classList.add('js-loading');
+    setTimeout(function () { document.documentElement.classList.remove('js-loading'); }, 3500);
+  </script>
+  <link rel="stylesheet" href="../node_modules/@fontsource-variable/anybody/wdth.css">
+  <link rel="stylesheet" href="../node_modules/@fontsource-variable/jetbrains-mono/wght.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="bar">
+    <a class="bar-back" href="../index.html">← Conceptos</a>
+    <p class="bar-id"><span>Luciano Fritschy</span><span class="bar-status"><i class="led" aria-hidden="true"></i>Abierto a propuestas</span></p>
+    <div class="bar-tools">
+      <button type="button" id="sound-toggle" class="tool" aria-pressed="false">Sonido <b>off</b></button>
+      <button type="button" class="tool" data-motion-toggle aria-pressed="false"><span class="long">Movimiento</span><span class="short">Mov.</span> <b>completo</b></button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="scene scene-hero" id="inicio" aria-labelledby="name">
+      <h1 class="name" id="name" aria-label="Luciano Fritschy">
+        <span class="name-line" aria-hidden="true">LUCIANO</span>
+        <span class="name-line" aria-hidden="true">FRITSCHY</span>
+      </h1>
+      <div class="hero-foot">
+        <p class="tagline">Diseñador interactivo.<br>Interfaces que responden, en pantalla, en código y en hardware.</p>
+        <ul class="roles" aria-label="Perfiles">
+          <li>Frontend</li><li>UX/UI</li><li>Design systems</li><li>Arduino · IoT</li><li>Docencia</li>
+        </ul>
+      </div>
+      <p class="hint">Pasá el cursor (o arrastrá el dedo) sobre las letras. Elegí una escena con los pads o con las teclas 1 a 4.</p>
+    </section>
+  </main>
+
+  <nav class="pads" aria-label="Escenas">
+    <button type="button" class="pad" data-go="0" aria-current="page"><i class="pad-led" aria-hidden="true"></i><span class="pad-key" aria-hidden="true">1</span><span class="pad-label">Inicio</span></button>
+    <button type="button" class="pad" data-go="1"><i class="pad-led" aria-hidden="true"></i><span class="pad-key" aria-hidden="true">2</span><span class="pad-label">Contratame</span></button>
+    <button type="button" class="pad" data-go="2"><i class="pad-led" aria-hidden="true"></i><span class="pad-key" aria-hidden="true">3</span><span class="pad-label">Jugá</span></button>
+    <button type="button" class="pad" data-go="3"><i class="pad-led" aria-hidden="true"></i><span class="pad-key" aria-hidden="true">4</span><span class="pad-label">Aprendé</span></button>
+  </nav>
+
+  <div class="curtain" aria-hidden="true"></div>
+
+  <script src="../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../node_modules/gsap/dist/SplitText.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

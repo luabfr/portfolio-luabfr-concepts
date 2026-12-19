@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es" data-concept="b">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Concepto B · Del token al gesto (prototipo)</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#efece4">
+  <script>
+    document.documentElement.classList.add('js-loading');
+    setTimeout(function () { document.documentElement.classList.remove('js-loading'); }, 3500);
+  </script>
+  <link rel="stylesheet" href="../node_modules/@fontsource-variable/fraunces/full.css">
+  <link rel="stylesheet" href="../node_modules/@fontsource-variable/jetbrains-mono/wght.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="bar">
+    <a class="bar-back" href="../index.html">← Conceptos</a>
+    <p class="bar-id">Luciano Fritschy</p>
+    <nav class="bar-nav" aria-label="Secciones">
+      <a href="#transformacion">Transformación</a>
+      <a href="#casos">Casos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button type="button" class="tool" data-motion-toggle aria-pressed="false"><span class="long">Movimiento</span><span class="short">Mov.</span> <b>completo</b></button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="h1">
+      <div class="hero-inner">
+        <p class="eyebrow">Diseñador interactivo · Frontend · UX/UI · Arduino · Docencia</p>
+        <h1 id="h1" aria-label="Del token al gesto.">
+          <span class="h1-line" aria-hidden="true">Del token</span>
+          <span class="h1-line" aria-hidden="true">al gesto.</span>
+        </h1>
+        <div class="hero-foot">
+          <p class="lead">Soy Luciano Fritschy. Diseño y construyo interfaces: desde el sistema de diseño de una app hasta el brazo robótico que responde a tus manos.</p>
+          <p class="cue" aria-hidden="true">Scrolleá <span>↓</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="transformacion" aria-labelledby="h-story">
+      <div class="story-pin">
+        <div class="story-copy">
+          <h2 id="h-story" class="story-h">De un token a un servo</h2>
+          <div class="caps"></div>
+          <div class="progress" aria-hidden="true">
+            <b class="counter">01</b><span>/04</span>
+            <div class="rail"><i class="is-on"></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <div class="stage" aria-hidden="true">
+          <span class="tt tt-1"><i></i>color.action.primary</span>
+          <span class="tt tt-2">radius.md</span>
+          <span class="tt tt-3">space.4</span>
+          <div class="phone">
+            <span class="phone-cap">servo / 1</span>
+            <div class="slider"><i class="slider-fill"></i><i class="slider-knob"></i></div>
+            <span class="phone-read"><b class="deg">0</b>°</span>
+          </div>
+          <div class="obj"><span class="obj-label">Enviar</span></div>
+          <svg class="servo" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+            <path d="M 26.7 123.3 A 78 78 0 0 1 173.3 123.3" stroke-dasharray="2 8" opacity=".55"/>
+            <rect x="54" y="150" width="92" height="34" rx="8"/>
+            <g class="arm">
+              <rect x="95" y="62" width="10" height="88" rx="5" fill="currentColor" stroke="none"/>
+              <circle cx="100" cy="58" r="10" fill="var(--accent)" stroke="none"/>
+            </g>
+            <circle cx="100" cy="150" r="12" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+      </div>
+      <div class="steps-static"></div>
+    </section>
+
+    <section class="cases" id="casos" aria-labelledby="h-cases">
+      <h2 class="cases-title" id="h-cases">Casos</h2>
+      <p class="cases-lead">Tocá una tarjeta para abrirla. Escape la cierra.</p>
+      <div class="grid"></div>
+      <p class="proto-foot">Prototipo · contenido de muestra</p>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="h-contact">
+      <h2 class="contact-title" id="h-contact">Hablemos.</h2>
+      <div class="contact-foot">
+        <p>Abierto a propuestas como Frontend, UX/UI, Design Engineer y roles afines. También a charlas, talleres y proyectos de arte interactivo.</p>
+        <ul class="contact-links">
+          <li><a href="https://github.com/luabfr" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/lucianofritschy/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="../node_modules/gsap/dist/gsap.min.js"></script>
+  <script src="../node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+  <script src="../node_modules/gsap/dist/SplitText.min.js"></script>
+  <script src="../node_modules/gsap/dist/Flip.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
