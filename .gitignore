@@ -2,3 +2,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+
+# Salida de scripts/build-pages.mjs (se publica con GitHub Pages)
+dist/

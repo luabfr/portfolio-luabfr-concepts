@@ -1,5 +1,7 @@
 # Prototipos de concepto del portfolio
 
+> **Publicación:** se publica en GitHub Pages con `.github/workflows/pages.yml`. `node scripts/build-pages.mjs` arma `dist/` copiando GSAP y las fuentes desde `node_modules` (requiere `npm ci`).
+
 Tres prototipos para elegir una dirección creativa **con los ojos**. No son el sitio final: el contenido es de muestra y no hay nombres de clientes.
 
 > **Estado: archivo (19/12/2026).** Decisión tomada: el sitio real sigue el **concepto A**. De **B** se retoma la historia fijada por scroll («del token al servo», la segunda sección). **C** se conserva como la estética de futuros proyectos maker, IoT y educativos. Este repositorio queda congelado como referencia; el sitio nuevo vive aparte. Ver `ADR-007` en el repositorio del sitio.
